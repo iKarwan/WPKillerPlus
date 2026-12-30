@@ -1,2 +1,76 @@
 # WPKillerPlus
-A whole new WhatsApp experience!
+* A whole new WhatsApp experience!
+
+## Screenshots
+| ![1](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG) | ![2](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG) | ![3](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG)|
+|---|---|---|
+|  ![4](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG) | ![5](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG) |
+
+## Recommended iOS Firmware & WhatsApp App Versions
+* iOS / iPadOS 16.0 - 27.x
+* Latest WhatsApp
+
+## Depiction Page
+[Click here to read more about WPKillerPlus](https://repo.ikghd.me/depictions/?p=me.ikghd.wpkplus)
+
+## Download Links
+
+<details>
+<summary><b>Jailbreak</b></summary>
+
+Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download from there.
+
+</details>
+
+<details>
+<summary><b>Sideloading / TrollStore (No Jailbreak)</b></summary>
+
+| Application | Bundle | Version | WPKillerPlus | File Type |
+|---|---|---|---|---|
+| [WhatsApp IPA](https://ikghd.site/ipa/WhatsApp_WPKillerPlus_1.0.ipa) | net.whatsapp.WhatsApp | Latest | 1.0 | IPA |
+| [TrollStore & Plugin](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | Latest | 1.0 | tipa |
+
+</details>
+
+<details>
+<summary><b>How to Sideload on non-jailbroken devices</b></summary>
+
+### Requirementsz
+1. A computer running macOS or Windows
+2. Internet connection
+3. Apple ID (email & password)
+
+
+### AltStore
+* Download and install AltServer from [here](https://altstore.io).
+
+    * You can copy and add this source to your source list in AltStore ..
+    * [ https://repo.ikghd.me/repo.json
+
+
+### Sideloadly
+* Download and install Sideloadly from [here](https://sideloadly.io).
+
+* Download the YouTube app from the link above, drag the TikTok app into the Sideloadly app, enter your Apple ID account, and sign it.
+
+
+### Installing with third party AppStore
+*
+    * You can copy and add this source to your source list AltStore, LC, Esign, etc ..
+    * [ https://repo.ikghd.me/repo.json
+
+
+### TrollStore TIPA
+* Download and install TrollStore from [here](https://github.com/opa334/TrollStore).
+* Copy this link [here](https://ikghd.site/ipa/TikTok_48.3_TTKillerPlus_2.7_TrollStore.tipa) and paste it into the "Install from URL" option in TrollStore.
+
+
+### Telegram Channel
+* You can always download the IPA from our Telegram channel using the link [here](https://t.me/ikgipa).
+
+</details>
+
+### Donations
+> Donations are always appreciated to keep the project going!
+>
+> [![PayPal](https://img.shields.io/badge/PayPal-Donate-blue?logo=paypal)](https://www.paypal.com/donate/?hosted_button_id=HG4NT5LFR29DW) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Donate-yellow?logo=buymeacoffee)](https://www.buymeacoffee.com/ikghd)

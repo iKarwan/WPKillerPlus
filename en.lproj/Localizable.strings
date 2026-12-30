@@ -1,0 +1,370 @@
+/* created on 01/01/2027 */
+/* by iKarwan */
+
+"GLOB_ENABLED" = "Enable";
+"wpk_server_identity" = "Unable to verify server identity.";
+"wpk_cleaner_title" = "⚡ WPKPlus CLEANER";
+"wpk_cleaner_message" = "Advanced WPKPlus cleaner";
+"wpk_menu_unban" = "🔓 UNBAN Mode (internal flag only)";
+"wpk_menu_fast" = "🚀 Fast wipe (Sandbox + AppGroups + ID)";
+"wpk_menu_deep" = "💣 Deep wipe (Keychain + all files)";
+"wpk_menu_license" = "🔑 Wipe Activation License data";
+"wpk_menu_keychain" = "🗑️ Wipe keychain only";
+"wpk_menu_reset" = "🔄 Complete app reset";
+"wpk_unban_title" = "🔓 UNBAN Mode";
+"wpk_unban_message" = "This will clear internal ban flags and reset app identifiers.\n\nClears: UserDefaults, App Identifiers";
+"wpk_clear_flags" = "Clear Flags";
+"wpk_clearing_flags" = "Clearing flags...";
+"wpk_flags_done_title" = "✅ Flags Cleared";
+"wpk_flags_done_message" = "Internal flags have been reset. Restart the app for changes to take effect.";
+"wpk_fast_title" = "🚀 Fast Wipe";
+"wpk_fast_message" = "Quick clean that removes app data and cache while preserving keychain.\n\n⚠️ Your data will be deleted!";
+"wpk_fast_button" = "Fast Wipe";
+"wpk_fast_progress" = "Fast wiping...";
+"wpk_fast_done_title" = "✅ Fast Wipe Complete";
+"wpk_fast_done_message" = "App data cleared successfully. The app will now restart.";
+"wpk_deep_title" = "💣 Deep Wipe";
+"wpk_deep_message" = "Complete data removal including keychain credentials.\n\n⚠️ This will sign you out and delete all data!";
+"wpk_deep_button" = "Deep Wipe";
+"wpk_deep_progress" = "Deep wiping...";
+"wpk_deep_done_title" = "✅ Deep Wipe Complete";
+"wpk_deep_done_message" = "All data including keychain has been cleared. The app will now restart.";
+"wpk_key_title" = "🔑 Wipe activation key";
+"wpk_key_message" = "Remove only activation key data (⚠️ You will need to reactivate the license key again!)";
+"wpk_key_button" = "Wipe activation License";
+"wpk_key_progress" = "Wiping activation key...";
+"wpk_key_done_title" = "✅ Activation Key Wiped";
+"wpk_key_done_message" = "License data has been cleared.";
+"wpk_kc_title" = "🗑️ Wipe Keychain";
+"wpk_kc_message" = "Remove only keychain data (passwords, tokens, credentials).\n\n⚠️ You will be signed out!";
+"wpk_kc_button" = "Wipe Keychain";
+"wpk_kc_progress" = "Wiping keychain...";
+"wpk_kc_done_title" = "✅ Keychain Wiped";
+"wpk_kc_done_message" = "Keychain data has been cleared. The app will now restart.";
+"wpk_reset_title" = "🔄 Complete App Reset";
+"wpk_reset_message" = "Nuclear option - resets everything to factory state.\n\n⚠️ THIS CANNOT BE UNDONE!";
+"wpk_reset_button" = "Reset Everything";
+"wpk_reset_progress" = "Resetting everything...";
+"wpk_reset_done_title" = "✅ Complete Reset Done";
+"wpk_reset_done_message" = "App has been completely reset to factory state. The app will now restart.";
+"wpk_cant_identify" = "Couldn't identify this chat";
+"wpk_marked_seen" = "Marked as seen";
+"wpk_nothing_mark" = "Nothing to mark";
+"wpk_typing_hidden" = "Typing hidden: they can't see you type";
+"wpk_typing_visible" = "Typing visible: they can see you type";
+"wpk_who_in_group" = "%@ in %@";
+"wpk_a_group" = "a group";
+"wpk_someone" = "Someone";
+"wpk_media_message" = "📎 Media message";
+"wpk_unsent" = "🚫 %@ unsent a message";
+"wpk_cant_send" = "Can't send: see log";
+"wpk_preparing_video" = "Preparing video…";
+"wpk_convert_failed" = "Couldn't convert video";
+"wpk_from_files" = "From Files";
+"wpk_from_gallery" = "From Gallery";
+"wpk_saved_photo" = "Saved photo to Photos";
+"wpk_saved_video" = "Saved video to Photos";
+"wpk_save_failed" = "Save failed";
+"wpk_nothing_save" = "Nothing to save yet";
+"wpk_marked_opened" = "Marked as opened";
+"wpk_original_message" = "Original Message";
+"wpk_close" = "Close";
+"wpk_copy" = "Copy";
+"wpk_deleted_body" = "Sent:\n%@\n\nDeleted:\n%@\n\nOriginal Text:\n%@";
+"wpk_no_text" = "(no text)";
+"wpk_deleted_title" = "Deleted Message";
+"wpk_copy_text" = "Copy Text";
+"wpk_unknown" = "Unknown";
+"wpk_hide_read" = "Hide Read Receipts";
+"wpk_hide_read_sub" = "Use the eye button in a chat to mark as seen";
+"wpk_hide_typing" = "Hide Typing";
+"wpk_hide_typing_sub" = "Hide typing and recording status";
+"wpk_keep_deleted" = "Keep Deleted Messages";
+"wpk_keep_deleted_sub" = "Keep unsent messages and mark them with ✕";
+"wpk_unsend_alerts" = "Unsend Alerts";
+"wpk_unsend_alerts_sub" = "Banner when someone unsends (needs Keep Deleted)";
+"wpk_edit_history" = "Edit History";
+"wpk_edit_history_sub" = "Save the original text of edited messages";
+"wpk_send_media" = "Send Audio & Video";
+"wpk_send_media_sub" = "Upload button next to the camera";
+"wpk_vo_keep" = "Keep View Once";
+"wpk_vo_keep_sub" = "Don't expire it until you mark it opened";
+"wpk_vo_save" = "Save View Once";
+"wpk_vo_save_sub" = "Show save buttons for view once media";
+"wpk_hide_ai" = "Hide Meta AI Button";
+"wpk_restart_sub" = "Tap ✓ at the top to restart and apply";
+"wpk_tab_updates" = "Updates";
+"wpk_tab_calls" = "Calls";
+"wpk_tab_communities" = "Communities";
+"wpk_tab_chats" = "Chats";
+"wpk_tab_you" = "You";
+"wpk_sec_privacy" = "PRIVACY";
+"wpk_sec_messages" = "MESSAGES";
+"wpk_sec_viewonce" = "VIEW ONCE";
+"wpk_sec_interface" = "INTERFACE";
+"wpk_sec_tabs" = "TABS";
+"wpk_tabs_footer" = "Turn a tab off to hide it right away. Tap the circle to open that tab when WhatsApp launches. Chats or You always stays on.";
+"wpk_reset_default" = "Reset to Default";
+"wpk_sec_confirm" = "CONFIRMATIONS";
+"wpk_confirm_send" = "Confirm Before Sending";
+"wpk_confirm_send_sub" = "Ask when you tap the send button";
+"wpk_confirm_send_ask" = "Send this message?";
+"wpk_send" = "Send";
+"wpk_cancel" = "Cancel";
+"wpk_confirm_note" = "Confirm Voice Messages";
+"wpk_confirm_note_sub" = "Ask before a recording is sent";
+"wpk_confirm_note_ask" = "Send this voice message?";
+"wpk_confirm_call" = "Confirm Voice Calls";
+"wpk_confirm_call_sub" = "Ask before starting a voice call";
+"wpk_confirm_call_ask" = "Start a voice call?";
+"wpk_confirm_video" = "Confirm Video Calls";
+"wpk_confirm_video_sub" = "Ask before starting a video call";
+"wpk_confirm_video_ask" = "Start a video call?";
+"wpk_call" = "Call";
+"wpk_sec_notif" = "NOTIFICATIONS";
+"wpk_bg_mode" = "Run in Background";
+"wpk_bg_mode_sub" = "Keep the app alive briefly after leaving, so a message can still arrive";
+"wpk_real_notif" = "Real Notifications";
+"wpk_real_notif_sub" = "Add a notification for new messages, separate from WhatsApp's own";
+"wpk_hide_preview" = "Hide Message Preview";
+"wpk_hide_preview_sub" = "Show the chat name only, not the message text";
+"wpk_new_message" = "New message";
+"wpk_sec_call_record" = "CALL RECORDING";
+"wpk_call_record" = "Enable Recording";
+"wpk_call_record_sub" = "Show a record button during calls (records both sides of the call)";
+"wpk_call_record_auto" = "Auto-record Calls";
+"wpk_call_record_auto_sub" = "Start recording automatically when a call connects";
+
+
+
+"OTHER_TWEAKS" = "Other Projects";
+"DEVELOPER" = "DEVELOPER";
+"select_icon_theme" = "Select app icon";
+
+/* ── Compatibility footer ─────────────────────────────────────── */
+"compatible_ver" = "Compatible";
+"not_compatible_ver" = "Not Compatible";
+"compatible_legacy_ver" = "Compatible (Legacy)";
+"unknown_ver" = "Unknown";
+
+/* ── Language picker ──────────────────────────────────────────── */
+"SELECT_LANGUAGE" = "Select Language";
+"AUTO_LANGUAGE" = "Auto (System)";
+"CANCEL" = "Cancel";
+
+"terms_privacy" = "Terms & refund";
+"retrieve_icense" = "Retrieve license";
+
+/* clearCaches */
+"clearonstartup" = "Clear on Startup";
+"clearcache" = "Clear Cache";
+"On" = "On";
+"Off" = "Off";
+"calculating" = "Calculating…";
+"clearcache_confirm" = "This will free up";
+"clearcache_success" = "of cache has been cleared.";
+
+/* Unlink Email from License */
+"unlink_email" = "Unlink Email";
+"unlink_confirmation" = "Confirm Unlink";
+"unlink_email_explanation" = "Are you sure you want to unlink this email from your license?";
+"unlink" = "Unlink";
+"close" = "Close";
+"error_unlink" = "Error";
+"error_unlink_desc" = "Failed to unlink email.";
+"success_unlink" = "Success";
+"success_unlink_desc" = "Email unlinked successfully.";
+
+/* promptForActivation */
+"license_option" = "License Options";
+"license_option_disc" = "Select an option:";
+"activate_new_license" = "Activate New License";
+"restore_license" = "Restore License";
+"renew_license" = "Buy Subscription";
+"buy_license" = "Buy License";
+"activate_new_license_disc" = "Enter your email and license key below.";
+"email" = "Email";
+"license_key" = "License Key";
+"activate" = "Activate";
+"invalid_email" = "Invalid Email";
+"invalid_email_disc" = "Enter a valid email address.";
+"invalid_license" = "Invalid License";
+"license_key_empty" = "License key cannot be empty.";
+"license_key_length_wrong" = "Invalid license key length.\nPlease enter a valid key.";
+
+/* promptForRestore */
+"restore_notice" = "Restore Process Updated";
+"restore_notice_desc" = "The restore process has changed. After restoring your license, you must copy your key and return to the activation screen to activate using your email and key again.";
+"restore_license_disc" = "Enter the email linked to your license.";
+"restore" = "Restore";
+"copy_license_key" = "Copy License Key";
+"license_key_copied_to_clipboard" = "License key copied to clipboard.";
+"license_details" = "License Details";
+"license_details_disc" = "License Key: %@\n\nExpiration: %@\n\n%@";
+"license_restored_successfully" = "License is active.";
+"license_restored" = "License Restored";
+"restore_failed" = "Restore Failed";
+"copied_key" = "Copied to clipboard";
+
+/* enter license prompt */
+"enter_license_key" = "Enter License Key";
+"enter_license_key_disc" = "Enter your license key to authenticate.";
+"license_key_authenticated" = "License authenticated. Expires on: %@";
+"authentication_successful" = "Authentication Successful";
+"key_used_on_another_device" = "License already activated on another device.";
+"key_is_in_use_on_another_device" = "This license is in use on another device. Use a different key.";
+"email_associated_with_another_key" = "Email already linked to another license.";
+"authentication_failed" = "Authentication Failed";
+"email_associated_with_defferent_key" = "This email is linked to a different key. Use another email or key.";
+"key_expired" = "Key Expired";
+"license_expired" = "License Expired";
+"license_expired_disc" = "Your license has expired. Please renew.";
+"license_verification_failed" = "License Verification Failed";
+"no_internet" = "No Internet";
+"no_internet_disc" = "Internet connection required for authentication.";
+"license_disc" = "The entered license key is invalid.";
+
+/* other stuff */
+
+/* Added — missing keys referenced by LOC() in Tweak.xm / RootOptionsController.m */
+"OK" = "OK";
+"DISMISS" = "Dismiss";
+"WELCOME_ALERT" = "Welcome to WPKPlus! Long-press the eye icons for per-chat options.";
+"default" = "Default";
+
+/* Activity notifications */
+"wpk_tracked_contacts" = "Tracked Contacts";
+"wpk_add" = "Add";
+"wpk_notif_online_now" = "is now online";
+"wpk_notif_offline_now" = "is now offline";
+"status_online" = "Online";
+"status_offline" = "Offline";
+
+"wpk_exceptions" = "Exceptions";
+"wpk_exceptions_footer" = "These chats always send read receipts and show typing. Swipe to remove. You can also long press the eye icons inside a chat.";
+"wpk_exceptions_empty" = "No exceptions yet. Tap Add Contact to choose people from your contacts.";
+"wpk_except_on" = "Added to exceptions";
+"wpk_except_off" = "Removed from exceptions";
+"wpk_add_contact" = "Add Contact";
+
+/* Country code prompt (for numbers saved like 0750 767 8153) */
+"wpk_cc_title" = "Country Code";
+"wpk_cc_msg" = "Some numbers are saved without a country code. Enter yours once (for example 964 for Iraq).";
+"wpk_cc_placeholder" = "Country code, e.g. 964";
+
+/* Tracked contacts */
+
+/* Interface */
+"wpk_unlimited_pins" = "Unlimited Pins";
+"wpk_unlimited_pins_sub" = "Pin as many chats as you want to the top of the chat list";
+"wpk_status_download" = "Status Download";
+"wpk_status_download_sub" = "Adds a save button to the status viewer so you can keep photos and videos";
+"wpk_status_saved_photo" = "Photo saved to Photos";
+"wpk_status_saved_video" = "Video saved to Photos";
+"wpk_status_save_failed" = "Couldn't save this status";
+"wpk_status_nothing" = "Nothing to save here";
+
+/* Storage */
+"wpk_sec_storage" = "Storage";
+"wpk_clear_cache" = "Clear Cache & Temp";
+"wpk_calculating" = "Calculating…";
+"wpk_some_data" = "some";
+"wpk_clear_on_launch" = "Clear on Launch";
+"wpk_clear_on_launch_sub" = "Clear cache and temp files automatically every time WhatsApp opens";
+"wpk_storage_footer" = "Removes cache and temporary files only. Your chats, media and settings are not touched.";
+"wpk_clear_confirm_title" = "Clear Cache & Temp?";
+"wpk_clear_confirm_msg" = "This deletes about %@ of cache and temporary files. Your chats, media and settings are not deleted. WhatsApp may need to reload some previews.";
+"wpk_clear" = "Clear";
+"wpk_clear_done_title" = "Cleared";
+"wpk_clear_done_msg" = "Freed %@.";
+
+/* Exceptions (one list for Hide Read Receipt + Hide Typing) */
+
+/* Country code prompt (for numbers saved like 0750 767 8153) */
+
+/* Tracked contacts */
+
+/* Interface */
+
+/* Storage */
+
+/* Contact picker */
+"wpk_done" = "Done";
+"wpk_search" = "Search";
+
+/* Call Recordings screen */
+"wpk_call_recordings" = "Call Recordings";
+"wpk_rec_settings" = "Recording Settings";
+"wpk_rec_enable" = "Enable Recording Feature";
+"wpk_rec_auto" = "Auto-record Calls";
+"wpk_rec_footer" = "If auto-recording is disabled, a floating icon will appear during calls for manual recording.";
+"wpk_call_log_title" = "Call Log";
+"wpk_rec_empty" = "No recordings yet. They appear here after a call.";
+"wpk_rec_options" = "Recording Options";
+"wpk_outgoing" = "Outgoing ↗";
+"wpk_incoming" = "Incoming ↙";
+"wpk_playing" = "Playing...";
+"wpk_share" = "Share";
+"wpk_delete" = "Delete";
+"wpk_delete_n" = "Delete %ld recording(s)?";
+"wpk_select" = "Select";
+
+/* Activity Notifications screen */
+"wpk_activity_notifications" = "Activity Notifications";
+"wpk_activation" = "Activation";
+"wpk_activity_enable" = "Enable Activity Notifications";
+"wpk_activity_footer" = "When enabled, you'll receive notifications when tracked contacts go online or offline on WhatsApp.";
+"wpk_log9_footer" = "Only the last 9 events are kept. The oldest one is replaced by each new event.";
+"wpk_log_empty" = "No activity recorded yet.";
+
+
+/* ---- added: missing keys */
+"wpk_online_list" = "Online List";
+"wpk_n_online" = "%lu online";
+"wpk_n_online_names" = "%lu online · %@";
+"wpk_nobody_online" = "Nobody online";
+"wpk_nobody_online_last" = "Nobody online · last: %@";
+"wpk_save" = "Save";
+"wpk_translate_send" = "Translate on Send";
+"wpk_translate_send_sub2" = "Tap Send to choose a language, translate and send";
+"wpk_translate_to" = "Translate to";
+"wpk_more_languages" = "More languages…";
+"wpk_all_languages" = "All languages";
+"wpk_send_without_translating" = "Send without translating";
+"wpk_recording" = "recording";
+"wpk_recordings" = "recordings";
+"wpk_sec_fmt" = "%ld sec";
+"wpk_fake_loc" = "Fake Location";
+"wpk_sec_location" = "Location";
+"wpk_location_section" = "Location";
+"wpk_fake_loc_enable" = "Enable Fake Location";
+"wpk_fake_loc_footer" = "Your location in WhatsApp is replaced with the place you choose when you share it.";
+"wpk_current_location" = "Current Location";
+"wpk_none_chosen" = "Not chosen";
+"wpk_select_location" = "Select Location";
+"wpk_search_places" = "Search places";
+"wpk_tap_map" = "Tap the map to choose a place.";
+"wpk_save_location" = "Save Location";
+"wpk_location_name" = "Name";
+"wpk_saved_locations" = "Saved Locations";
+"wpk_workspace" = "iKG Workspace";
+
+
+/* ---- added: missing keys */
+"wpk_status_hide_seen" = "Hide Status Seen";
+"wpk_status_hide_seen_sub" = "Opening a status does not mark it as seen. Tap the eye in the status viewer to mark it";
+"wpk_status_marked_seen" = "Marked as seen";
+"wpk_status_nothing_mark" = "Nothing to mark as seen";
+
+/* ---- added: fake location sheet + screenshot block */
+"wpk_system_default" = "System Default";
+"wpk_use_location" = "Use This Location";
+"wpk_block_shot" = "Block Screenshot Detection";
+"wpk_block_shot_sub" = "WhatsApp can't tell when you screenshot or record the screen";
+
+/* ---- added: missing keys */
+"FAQ" = "FAQ";
+"I'm Subscribed" = "I'm Subscribed";
+"wpk_all_off" = "Turn Off All Features";
+"wpk_all_off_sub" = "Pauses every feature. Your settings are kept. Restart WhatsApp after changing.";
+"wpk_online_status" = "Show Online Status";
