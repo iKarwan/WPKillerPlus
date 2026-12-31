@@ -28,7 +28,7 @@ Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download f
 | Application | Bundle | Version | WPKillerPlus | File Type |
 |---|---|---|---|---|
 | [WhatsApp IPA](https://ikghd.site/ipa/WhatsApp_WPKillerPlus_1.1.ipa) | net.whatsapp.WhatsApp | Latest | 1.1 | IPA |
-| [TrollStore & Plugin](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | Latest | 1.1 | tipa |
+| [TrollStore - Plugin &  Duplicate ](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | Latest | 1.1 | tipa |
 
 </details>
 
