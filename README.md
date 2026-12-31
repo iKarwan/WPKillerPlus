@@ -8,7 +8,7 @@
 
 ## Recommended iOS Firmware & WhatsApp App Versions
 * iOS / iPadOS 16.0 - 27.x
-* Latest WhatsApp
+* WhatsApp v26.48 and newer ...
 
 ## Depiction Page
 [Click here to read more about WPKillerPlus](https://repo.ikghd.me/depictions/?p=me.ikghd.wpkplus)
@@ -27,8 +27,8 @@ Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download f
 
 | Application | Bundle | Version | WPKillerPlus | File Type |
 |---|---|---|---|---|
-| [WhatsApp IPA](https://ikghd.site/ipa/WhatsApp_WPKillerPlus_1.0.ipa) | net.whatsapp.WhatsApp | Latest | 1.0 | IPA |
-| [TrollStore & Plugin](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | Latest | 1.0 | tipa |
+| [WhatsApp IPA](https://ikghd.site/ipa/WhatsApp_WPKillerPlus_1.1.ipa) | net.whatsapp.WhatsApp | Latest | 1.1 | IPA |
+| [TrollStore & Plugin](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | Latest | 1.1 | tipa |
 
 </details>
 
