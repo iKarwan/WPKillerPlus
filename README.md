@@ -27,8 +27,7 @@ Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download f
 
 | Application | Bundle | Version | WPKillerPlus | File Type |
 |---|---|---|---|---|
-| [WhatsApp IPA](https://ikghd.site/ipa/WhatsApp_WPKillerPlus_1.1.ipa) | net.whatsapp.WhatsApp | Latest | 1.1 | IPA |
-| [TrollStore - Plugin &  Duplicate ](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | Latest | 1.1 | tipa |
+| [WhatsApp IPA's - Plugin &  Duplicate ↓](https://repo.ikghd.me/WPKPlus) | net.whatsapp.WhatsApp | 26.49 | 1.2 | IPA |
 
 </details>
 
@@ -62,7 +61,7 @@ Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download f
 
 ### TrollStore TIPA
 * Download and install TrollStore from [here](https://github.com/opa334/TrollStore).
-* Copy this link [here](https://ikghd.site/ipa/TikTok_48.3_TTKillerPlus_2.7_TrollStore.tipa) and paste it into the "Install from URL" option in TrollStore.
+* Copy this link [here](https://repo.ikghd.me/WPKPlus) and paste it into the "Install from URL" option in TrollStore.
 
 
 ### Telegram Channel
