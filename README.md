@@ -4,7 +4,7 @@
 ## Screenshots
 | ![1](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/1.PNG) | ![2](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/2.PNG) | ![3](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/3.PNG)|
 |---|---|---|
-|  ![4](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG) | ![5](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG) |
+|  ![4](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/4.PNG) | ![5](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/5.PNG) | ![6](https://repo.ikghd.me/depictions/me.ikghd.wpkplus/screenshots/6.PNG) |
 
 ## Recommended iOS Firmware & WhatsApp App Versions
 * iOS / iPadOS 16.0 - 27.x
